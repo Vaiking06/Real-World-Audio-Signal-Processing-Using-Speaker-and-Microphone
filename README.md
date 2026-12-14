@@ -1,6 +1,6 @@
 # Real-World Audio Signal Processing Using Speaker and Microphone
 
-An experimental Digital Signal Processing project exploring the generation, playback, recording, and analysis of audio signals using MATLAB, a speaker, and a microphone.
+An experimental Digital Signal Processing project exploring audio signal generation, playback, recording, and analysis using MATLAB, a physical speaker, and a microphone.
 
 The project investigates how audio signals behave when transmitted through a real-world acoustic environment and recorded at different speaker–microphone separation distances.
 
@@ -10,7 +10,7 @@ The project investigates how audio signals behave when transmitted through a rea
 
 The objective of this project is to study the characteristics of audio signals before and after acoustic transmission, and to understand how the speaker, microphone, and propagation distance influence the received signals.
 
-Five different audio signals are generated in MATLAB, saved as `.wav` files, played through a speaker, and recorded using a microphone at three different distances:
+Five different audio signals are generated in MATLAB, saved as `.wav` files, played through a physical speaker, and recorded using a microphone at three different distances:
 
 - 3 metres
 - 5 metres
@@ -33,15 +33,13 @@ The original and recorded signals are subsequently analysed and compared in the 
 
 ## Experimental Setup
 
-The experiment uses a physical speaker to reproduce the MATLAB-generated audio signals and a microphone to capture the resulting acoustic signals.
+The experiment uses a physical speaker to reproduce MATLAB-generated audio signals and a microphone to capture the resulting acoustic signals.
 
 The recorded signals are acquired at three different separation distances to investigate the effect of distance on signal amplitude and spectral characteristics.
 
-<p align="center">
-  <img src="Reference_Images/topic.png" width="85%" alt="Project experimental setup and topic">
-</p>
+![Experimental Setup](Reference_Images/topic.png)
 
-### Signal Generation Parameters
+### Signal Generation and Recording Parameters
 
 | Parameter | Value |
 |---|---|
@@ -55,38 +53,41 @@ The recorded signals are acquired at three different separation distances to inv
 
 ## Signal Generation
 
-Five different signals are generated using MATLAB. These include a sinusoidal signal, a siren signal, and musical signals synthesized using harmonic components.
+Five different signals are generated using MATLAB:
+
+1. **Signal 1:** 500 Hz cosine signal.
+2. **Signal 2:** Frequency-varying siren signal.
+3. **Signal 3:** Synthesized trumpet-tone melody.
+4. **Signal 4:** Synthesized musical signal using Samsung-tone harmonic characteristics.
+5. **Signal 5:** Synthesized Mahaan musical signal.
 
 The generated audio samples are stored in the `Audio/` directory.
+
+### Listen to the Original Signals
+
+The following links open the original WAV files directly. Use your browser's audio player to listen without manually downloading the files.
+
+| Signal | Audio |
+|---|---|
+| Signal 1 – 500 Hz Cosine | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal1.wav) |
+| Signal 2 – Siren | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal2.wav) |
+| Signal 3 – Trumpet Melody | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal3.wav) |
+| Signal 4 – Samsung Melody | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal4.wav) |
+| Signal 5 – Mahaan Melody | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal5.wav) |
 
 ### Generated Signal Waveforms
 
 The following figures illustrate the generated signals in the time domain.
 
-<p align="center">
-  <img src="Plots/waveform_1.png" width="85%" alt="Generated Signal 1 waveform">
-  <br><em>Signal 1</em>
-</p>
+![Signal 1 Waveform](Plots/waveform_1.png)
 
-<p align="center">
-  <img src="Plots/waveform_2.png" width="85%" alt="Generated Signal 2 waveform">
-  <br><em>Signal 2</em>
-</p>
+![Signal 2 Waveform](Plots/waveform_2.png)
 
-<p align="center">
-  <img src="Plots/waveform_3.png" width="85%" alt="Generated Signal 3 waveform">
-  <br><em>Signal 3</em>
-</p>
+![Signal 3 Waveform](Plots/waveform_3.png)
 
-<p align="center">
-  <img src="Plots/waveform_4.png" width="85%" alt="Generated Signal 4 waveform">
-  <br><em>Signal 4</em>
-</p>
+![Signal 4 Waveform](Plots/waveform_4.png)
 
-<p align="center">
-  <img src="Plots/waveform_5.png" width="85%" alt="Generated Signal 5 waveform">
-  <br><em>Signal 5</em>
-</p>
+![Signal 5 Waveform](Plots/waveform_5.png)
 
 ---
 
@@ -96,9 +97,9 @@ The generated and recorded signals are analysed using three complementary approa
 
 ### 1. Time-Domain Analysis
 
-Time-domain plots are used to examine the amplitude variations of the original and recorded signals.
+Time-domain plots are used to examine amplitude variations of the original and recorded signals.
 
-The waveforms are compared across the different recording distances to observe changes in signal amplitude and shape.
+The waveforms are compared across different recording distances to observe changes in signal amplitude and shape.
 
 ### 2. Frequency-Domain Analysis
 
@@ -110,7 +111,7 @@ The frequency spectra of the original and recorded signals are compared to inves
 
 Time-frequency analysis is performed using windowed FFT processing to observe how the frequency content evolves over time.
 
-A 256-point FFT is used for the time-frequency visualizations, with overlapping analysis frames.
+A 256-point FFT is used for the time-frequency visualizations, with 90% overlap between successive analysis frames.
 
 ---
 
@@ -145,11 +146,35 @@ For every signal, the analysis includes:
 
 The same analysis is performed for the remaining three signals.
 
-| Signal | Time-Domain Analysis | Frequency-Domain Analysis |
+| Signal | Time-Domain Analysis | Frequency-Domain and Time-Frequency Analysis |
 |---|---|---|
 | Signal 3 | [View Plot](Plots/sig3_1.png) | [View Plot](Plots/sig3_2.png) |
 | Signal 4 | [View Plot](Plots/sig4_1.png) | [View Plot](Plots/sig4_2.png) |
 | Signal 5 | [View Plot](Plots/sig5_1.png) | [View Plot](Plots/sig5_2.png) |
+
+---
+
+## Recorded Audio Samples
+
+The original signals and their corresponding recordings at different distances are available in the `Audio/` directory.
+
+### Signal 1
+
+| Recording Distance | Audio |
+|---|---|
+| 3 m | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal1_3m.wav) |
+| 5 m | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal1_5m.wav) |
+| 7 m | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal1_7m.wav) |
+
+### Signal 2
+
+| Recording Distance | Audio |
+|---|---|
+| 3 m | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal2_3m.wav) |
+| 5 m | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal2_5m.wav) |
+| 7 m | [▶ Listen](https://raw.githubusercontent.com/Vaiking06/Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/main/Audio/Signal2_7m.wav) |
+
+The recordings for Signals 3, 4, and 5 at all three distances are also available in the `Audio/` directory.
 
 ---
 
@@ -159,7 +184,7 @@ The project contains three MATLAB scripts, organized in the `Codes/` directory.
 
 | File | Description |
 |---|---|
-| `GenerateSignals.m` | Generates the five audio signals using MATLAB and defines the signal-generation functions. |
+| `GenerateSignals.m` | Generates the five audio signals and defines the signal-generation functions. |
 | `OriginalPlots.m` | Performs time-domain, frequency-domain, and time-frequency analysis of the original generated signals. |
 | `RecordedPlots.m` | Loads the original and recorded audio samples and generates comparative plots for different recording distances. |
 
@@ -168,7 +193,8 @@ The project contains three MATLAB scripts, organized in the `Codes/` directory.
 1. Clone or download this repository.
 2. Open MATLAB.
 3. Set the project root directory as the MATLAB working directory.
-4. Run the scripts in the following order:
+4. Ensure the audio files are accessible using the filenames referenced in the MATLAB scripts.
+5. Run the scripts in the following order:
 
 ```matlab
 run('Codes/GenerateSignals.m')
@@ -176,9 +202,9 @@ run('Codes/OriginalPlots.m')
 run('Codes/RecordedPlots.m')
 ```
 
-**Note:** The audio-generation script currently has its `audiowrite()` statements commented out. Uncomment these statements if you want to regenerate the WAV files.
+**Note:** The `audiowrite()` statements in `GenerateSignals.m` are currently commented out. Uncomment these statements if you want to regenerate the original WAV files.
 
-The plotting scripts expect the audio files to be available in the MATLAB working directory under the filenames referenced in the source code. Keep the `Audio/` directory accessible and adjust the audio paths if running the scripts from the repository root.
+The plotting scripts expect the audio files to be accessible from the current MATLAB working directory. Adjust the audio paths if running the scripts directly from the repository root.
 
 The scripts use MATLAB functions such as `sawtooth`, `hann`, and `bartlett`; the corresponding Signal Processing Toolbox functions may be required.
 
@@ -190,8 +216,15 @@ The scripts use MATLAB functions such as `sawtooth`, `hann`, and `bartlett`; the
 Real-World-Audio-Signal-Processing-Using-Speaker-and-Microphone/
 │
 ├── Audio/
-│   ├── Original audio samples
-│   └── Recorded audio samples
+│   ├── Signal1.wav
+│   ├── Signal2.wav
+│   ├── Signal3.wav
+│   ├── Signal4.wav
+│   ├── Signal5.wav
+│   ├── Signal1_3m.wav
+│   ├── Signal1_5m.wav
+│   ├── Signal1_7m.wav
+│   └── ... (remaining recorded samples)
 │
 ├── Codes/
 │   ├── GenerateSignals.m
@@ -242,4 +275,3 @@ For a detailed explanation of the theoretical background, experimental setup, im
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
