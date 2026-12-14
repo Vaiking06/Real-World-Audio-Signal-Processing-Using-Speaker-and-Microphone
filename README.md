@@ -125,27 +125,34 @@ For every signal, the analysis includes:
 - Frequency-domain spectrum comparison.
 - Time-frequency representation.
 
-The following figures show representative comparisons for Signal 1.
-
 ### Signal 1 – Time-Domain Comparison
 
-<p align="center">
-  <img src="Plots/sig1_1.png" width="95%" alt="Signal 1 time-domain comparison at different recording distances">
-</p>
+\<p align="center">
+&#x20; \<img src="Plots/sig1_1.png" width="95%" alt="Signal 1 time-domain comparison at different recording distances">
+\</p>
 
 ### Signal 1 – Frequency and Time-Frequency Analysis
 
-<p align="center">
-  <img src="Plots/sig1_2.png" width="95%" alt="Signal 1 frequency-domain and time-frequency comparison">
-</p>
+\<p align="center">
+&#x20; \<img src="Plots/sig1_2.png" width="95%" alt="Signal 1 frequency-domain and time-frequency comparison">
+\</p>
+
+### Signal 2 – Time-Domain Comparison
+
+\<p align="center">
+&#x20; \<img src="Plots/sig2_1.png" width="95%" alt="Signal 2 time-domain comparison at different recording distances">
+\</p>
+
+### Signal 2 – Frequency and Time-Frequency Analysis
+
+\<p align="center">   \<img src="Plots/sig2_2.png" width="95%" alt="Signal 2 frequency-domain and time-frequency comparison"> \</p>
 
 ### Analysis of Remaining Signals
 
-The same analysis is performed for the remaining four signals.
+The same analysis is performed for the remaining three signals.
 
-| Signal | Time-Domain Analysis | Frequency-Domain Analysis |
-|---|---|---|
-| Signal 2 | [View Plot](Plots/sig2_1.png) | [View Plot](Plots/sig2_2.png) |
+| Signal   | Time-Domain Analysis          | Frequency-Domain Analysis     |
+| -------- | ----------------------------- | ----------------------------- |
 | Signal 3 | [View Plot](Plots/sig3_1.png) | [View Plot](Plots/sig3_2.png) |
 | Signal 4 | [View Plot](Plots/sig4_1.png) | [View Plot](Plots/sig4_2.png) |
 | Signal 5 | [View Plot](Plots/sig5_1.png) | [View Plot](Plots/sig5_2.png) |
